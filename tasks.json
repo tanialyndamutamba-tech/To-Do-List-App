@@ -1,0 +1,20 @@
+[
+    {
+        "task": "Complete my Python project",
+        "completed": true,
+        "priority": "Medium",
+        "due": "Not set"
+    },
+    {
+        "task": "1",
+        "priority": "Medium",
+        "due": "2026-12-15",
+        "completed": false
+    },
+    {
+        "task": "Practice python",
+        "priority": "High",
+        "due": "2026-12-14",
+        "completed": false
+    }
+]
